@@ -35,6 +35,3 @@ Language :
 
 C++
 
-File
-
-String.cpp
